@@ -42,7 +42,7 @@
         "optimize-autoloader": true
     },
     "require": {
-        "php": "8.3 - 8.5",
+        "php": "8.6",
         "composer-plugin-api": "^2.6"
     },
     "require-dev": {
