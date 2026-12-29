@@ -5,7 +5,7 @@ parameters:
     # level: max, the rule packs (strict, deprecation, phpunit) and checked exceptions
     # come from the shared base.
 
-    # Multi-version package (PHP 8.3 - 8.5): the floor and the ceiling of the supported range.
+    # Analyse the PHP versions in the CI matrix (8.3 through 8.5).
     phpVersion:
         min: 80300
         max: 80500
