@@ -22,7 +22,7 @@ When developing or using modules for webtrees, managing the installation process
 
 ## 📋 Requirements
 ### System Requirements
-- PHP 8.3 – 8.5
+- PHP 8.3 or later, below PHP 9 (`>=8.3 <9`)
 - Composer 2.6 or higher
 
 ## 🔧 Installation
@@ -69,7 +69,7 @@ When creating a webtrees module, set the package type to `webtrees-module` in yo
     "description": "Your module description",
     "type": "webtrees-module",
     "require": {
-        "php": "8.3 - 8.5",
+        "php": ">=8.3 <9",
         "magicsunday/webtrees-module-installer-plugin": "^2.0"
     }
 }
@@ -87,7 +87,7 @@ Themes are installed exactly like modules. Since a webtrees theme is a module as
     "description": "Your theme description",
     "type": "webtrees-theme",
     "require": {
-        "php": "8.3 - 8.5",
+        "php": ">=8.3 <9",
         "magicsunday/webtrees-module-installer-plugin": "^2.0"
     }
 }
