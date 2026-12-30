@@ -22,7 +22,7 @@ When developing or using modules for webtrees, managing the installation process
 
 ## 📋 Requirements
 ### System Requirements
-- PHP 8.2 or higher (compatible up to PHP 8.4)
+- PHP 8.2 or higher (compatible up to PHP 8.5)
 - Composer 2.6 or higher
 
 ## 🔧 Installation
